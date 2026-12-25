@@ -1,6 +1,6 @@
 # Hi, I'm Colin 👋
 
-Applied Mathematics (Financial Math) & Economics @ NC State | Incoming Risk Analyst Intern, Summer 2027 | Data Analyst Intern @ Meyer, Unkovic & Scott LLP (2026)
+Applied Mathematics (Financial Math) & Economics @ NC State | Incoming Risk Analyst Intern @ USAA, Summer 2027
 
 I build end-to-end quantitative projects: insurance and credit risk models, Monte Carlo simulations, and interactive dashboards.
 
